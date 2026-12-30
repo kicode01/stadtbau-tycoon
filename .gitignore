@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.log
+errors.txt
+.skyline-db.json
+vendor/codixel
+vendor/sprite-gen
+vendor/spritecook-skills

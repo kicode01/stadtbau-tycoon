@@ -1,0 +1,18 @@
+{
+  "name": "Penthouse Tycoon",
+  "short_name": "Penthouse",
+  "description": "Build a living, lit pixel-art skyscraper, manage synergies and elevators, and outbuild your rival.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
